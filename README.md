@@ -121,7 +121,7 @@ Full local stack = `docker compose up` (DB + API) **plus** `npm run dev` (web + 
 
 ## 🌐 Deployed on the office LAN
 
-Live for the team at **http://192.168.3.252:10000** — Caddy serves the built SPA and proxies `/api/*` to the API container on the same origin, so there is no CORS in production. The `ITLedger-AutoStart` scheduled task brings everything back after a reboot with nobody logged in, and re-checks every 5 minutes.
+Live for the team at **http://localhost:10000** — Caddy serves the built SPA and proxies `/api/*` to the API container on the same origin, so there is no CORS in production. The `ITLedger-AutoStart` scheduled task brings everything back after a reboot with nobody logged in, and re-checks every 5 minutes.
 
 The deployment departs from the dev setup above in ways that matter — Caddy is shared with another stack on this host, Compose has to run inside WSL, and Python is vendored. **See [`deploy/README.md`](deploy/README.md) before changing anything there.**
 
